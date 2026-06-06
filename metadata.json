@@ -1,0 +1,8 @@
+{
+  "name": "Nihongo Master: Học Bảng Chữ Cái",
+  "description": "Ứng dụng học tiếng Nhật cơ bản với Hiragana, Katakana, mẹo ghi nhớ và phát âm chất lượng cao sử dụng Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
